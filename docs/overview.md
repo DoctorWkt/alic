@@ -386,7 +386,7 @@ This also works to iterate across all the characters in a `string`:
   string fred= "Hello, world!\n";
   int8 ch;
 
-  foreach ch (string)
+  foreach ch (fred)
     printf("%c\n", ch);
 ```
 
